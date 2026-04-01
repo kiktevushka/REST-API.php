@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Поиск города по IP</title>
+</head>
+<body>
+
+    <h2>Определение местоположения по IP</h2>
+    <div>
+        <input type="text" id="ipInput" placeholder="Введите IP (например, 8.8.8.8)">
+        <button id="btnCheck">Проверить адрес</button>
+    </div>
+    
+    <div id="resultBlock" style="margin-top: 20px; font-weight: bold;">
+        Город: <span id="cityName">...</span>
+    </div>
+
+    <script src="ajax_rest.js"></script>
+</body>
+</html>
